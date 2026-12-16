@@ -285,8 +285,18 @@ const descendre = `<svg class="fleche" viewBox="0 0 16 16" aria-hidden="true"><p
                                 )}
                                 {data.statut === "disponible" && (
                                     <p class="stores">
-                                        {data.appStore && <a href={data.appStore}>App Store</a>}
-                                        {data.playStore && <a href={data.playStore}>Play Store</a>}
+                                        {data.appStore && (
+                                            <a class="action action-pleine" href={data.appStore}>
+                                                App Store
+                                                <Fragment set:html={fleche} />
+                                            </a>
+                                        )}
+                                        {data.playStore && (
+                                            <a class="action action-pleine" href={data.playStore}>
+                                                Google Play
+                                                <Fragment set:html={fleche} />
+                                            </a>
+                                        )}
                                     </p>
                                 )}
                                 <p class="projet-stack">{data.stack.join(" · ")}</p>
@@ -1262,6 +1272,13 @@ const descendre = `<svg class="fleche" viewBox="0 0 16 16" aria-hidden="true"><p
         text-transform: uppercase;
         padding-block: 12px;
         border-block: 1px solid var(--e-sombre);
+        max-width: none;
+    }
+
+    .stores {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
         max-width: none;
     }
 
