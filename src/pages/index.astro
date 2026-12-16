@@ -1,6 +1,8 @@
 ---
 import { Image } from "astro:assets";
 import { getCollection, render } from "astro:content";
+import appStore from "../assets/badges/app-store-fr.svg";
+import googlePlay from "../assets/badges/google-play-fr.png";
 import monogramme from "../assets/monogramme.svg?raw";
 import Layout from "../layouts/Layout.astro";
 
@@ -283,18 +285,19 @@ const descendre = `<svg class="fleche" viewBox="0 0 16 16" aria-hidden="true"><p
                                 {data.statut === "bientot" && data.mention && (
                                     <p class="mention">{data.mention}</p>
                                 )}
+                                {/* Badges officiels servis tels quels (pas d'<Image>, qui réencoderait
+                                    le PNG de Google en WebP avec pertes) : App Store en premier,
+                                    dégagement d'un quart de leur hauteur, ni retouche ni animation. */}
                                 {data.statut === "disponible" && (
                                     <p class="stores">
                                         {data.appStore && (
-                                            <a class="action action-pleine" href={data.appStore}>
-                                                App Store
-                                                <Fragment set:html={fleche} />
+                                            <a href={data.appStore}>
+                                                <img src={appStore.src} alt="Télécharger dans l'App Store" width={152} height={48} />
                                             </a>
                                         )}
                                         {data.playStore && (
-                                            <a class="action action-pleine" href={data.playStore}>
-                                                Google Play
-                                                <Fragment set:html={fleche} />
+                                            <a href={data.playStore}>
+                                                <img src={googlePlay.src} alt="Disponible sur Google Play" width={162} height={48} />
                                             </a>
                                         )}
                                     </p>
@@ -1278,8 +1281,20 @@ const descendre = `<svg class="fleche" viewBox="0 0 16 16" aria-hidden="true"><p
     .stores {
         display: flex;
         flex-wrap: wrap;
+        align-items: center;
         gap: 12px;
         max-width: none;
+    }
+
+    .stores a {
+        display: inline-flex;
+        border-radius: 9px;
+    }
+
+    .stores img {
+        display: block;
+        height: 48px;
+        width: auto;
     }
 
     .projet-stack {
