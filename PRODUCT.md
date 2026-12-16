@@ -52,10 +52,10 @@ mission, avec la mention « fondateur de Cernix ».
   projet sans toucher à la mise en page.
 - Projet vedette au lancement : TryCast, application mobile de pronostics rugby entre amis
   (score exact et bonus offensifs, points pondérés par les cotes, classements par ligue et
-  général, gratuite et sociale). Sortie prochaine sur l'App Store et le Play Store ; cible
+  général, gratuite et sociale). Disponible sur l'App Store et Google Play ; cible
   Coupe du monde 2027, soft-launch sur le 6 Nations 2027. Site : https://www.trycast.fr. Stack :
-  Expo / React Native, TypeScript, Supabase, TanStack Query, NativeWind. Les liens de store ne
-  sont pas encore publiés : le site doit pouvoir afficher « bientôt disponible » puis les liens.
+  Expo / React Native, TypeScript, Supabase, TanStack Query, NativeWind. Le site affiche les
+  liens de store (statut `disponible`) ; un futur projet pas encore sorti passe par `bientot`.
 - Undecided : liste des autres projets du portfolio (candidats dans `~/Code/personal` et
   `~/Code/opensource`, non confirmés) ; niveau de détail du parcours (le dossier de compétences
   est un document de mission, le site en reprend une version courte) ; dossier de compétences
@@ -84,7 +84,7 @@ mission, avec la mention « fondateur de Cernix ».
   https://www.linkedin.com/in/corentin--le--gal/, email corentin.legal@proton.me.
 - Portrait noir et blanc existant côté Cernix (`cernix/website/src/assets/corentin-le-gal.webp`),
   réutilisation non confirmée.
-- Absences : aucun témoignage, aucune métrique d'usage de TryCast (pas encore sorti) ; n'en
+- Absences : aucun témoignage, aucune métrique d'usage de TryCast ; n'en
   inventer aucune.
 
 ## Product Principles

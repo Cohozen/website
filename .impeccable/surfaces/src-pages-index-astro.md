@@ -29,7 +29,7 @@ pour les numéros de conduite. Filets fins, angles droits, aucune ombre.
 
 STORY: Nuit : qui je suis, mes liens. Montée cobalt : ce que je fais, la stack en mots.
 Rose : le parcours, quatre maisons en phases, pas une timeline. Aube : TryCast en pleine
-lumière, « bientôt sur les stores ». Plein jour : fondateur de Cernix, et pour une mission,
+lumière, sur l'App Store et Google Play. Plein jour : fondateur de Cernix, et pour une mission,
 cernix.fr.
 
 FIRST VIEWPORT: Plein écran noir sans profondeur, quelques étoiles éparses héritées de l'ancien
