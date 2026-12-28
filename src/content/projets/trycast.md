@@ -10,7 +10,7 @@ stack: [Expo, React Native, TypeScript, Supabase, TanStack Query, NativeWind]
 icone: ../../assets/trycast/icone.png
 captures:
   - src: ../../assets/trycast/prono.jpg
-    alt: "Écran de pronostic de TryCast : score exact du match Pays de Galles – Japon, bonus offensifs et répartition des pronos."
+    alt: "Écran de pronostic de TryCast : score exact du match France – Angleterre, bonus offensifs et points à gagner."
   - src: ../../assets/trycast/classement.jpg
     alt: "Classement d'une ligue privée dans TryCast : rang, points et pronos exacts de chaque membre."
 ---
